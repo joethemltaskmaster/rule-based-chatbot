@@ -9,7 +9,7 @@ import random
 # Bot persona - gives the chatbot a name and consistent tone
 bot_name = "DecodeBot"
 
-# --- Input categories -------------------------------------------------
+# Input categories
 # Expanded vocabulary: multiple phrasings map to the same intent
 greetings = ["hi", "hello", "hey", "hey there", "yo", "sup"]
 how_are_you = ["how are you", "how are you doing", "how's it going", "how you doing"]
@@ -62,7 +62,7 @@ def main():
             print(f"{bot_name}: You didn't say anything — go ahead, I'm listening.")
 
         # Nested condition: distinguish a plain greeting from a
-        # "how are you" style question for a more natural reply
+        # 'how are you' style question for a more natural reply
         elif user_input in greetings:
             print(f"{bot_name}: {random.choice(greeting_responses)}")
 
